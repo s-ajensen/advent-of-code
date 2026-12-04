@@ -1,4 +1,4 @@
-(ns day1-spec
+(ns y2026.day1-spec
   (:require [speclj.core :refer :all]
             [y2026.day1 :as sut]))
 
