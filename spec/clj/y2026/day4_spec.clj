@@ -23,4 +23,4 @@
 
   (context "part 2"
     (it "solves"
-      (should= 1 (sut/part-2)))))
+      (should= 1729 (sut/part-2)))))
